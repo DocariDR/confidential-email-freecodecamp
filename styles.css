@@ -6,3 +6,10 @@
     border: 2px solid lightgreen;
     box-sizing: border-box;
 }
+
+#confidential, #top-secret {
+    display: inline-block;
+    padding: 20px;
+    margin-left: 10px;
+    border: 1px solid green;
+}
