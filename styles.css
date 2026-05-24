@@ -5,6 +5,10 @@
     width: 500px;
     border: 2px solid lightgreen;
     box-sizing: border-box;
+    /*personnal styles*/
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #f4f1ea;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
 }
 
 #confidential, #top-secret {
