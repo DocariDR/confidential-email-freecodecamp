@@ -4,4 +4,5 @@
     margin: 50px;
     width: 500px;
     border: 2px solid lightgreen;
+    box-sizing: border-box;
 }
